@@ -1,0 +1,23 @@
+# Env files - never commit real secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.local.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
